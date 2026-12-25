@@ -12,8 +12,6 @@ def plot_floor(c, layout, n):
     k, unit = c["k"], "m" if c["unit"] == "metres" else "ft"
     fig, ax = plt.subplots(figsize=(8, 10))
     ox, oy = c["left"], c["front"]
-    fig, ax = plt.subplots(figsize=(8, 10))
-    ox, oy = c["left"], c["front"]
     def rect(x, y, w, l, **kw): ax.add_patch(Rectangle((x / k, y / k), w / k, l / k, **kw))
     rect(0, 0, c["width"], c["length"], fill=False, ls="--")
     rect(ox, oy, c["W"], c["D"], fill=False, lw=3)
