@@ -1,7 +1,7 @@
 import io, json
 import streamlit as st
 from matplotlib.backends.backend_pdf import PdfPages
-from smartbuild.engine import generate, Infeasible, ROOMS
+from engine import generate, Infeasible, ROOMS
 from smartbuild.viz import plot_floor, plot_3d, plt
 
 st.set_page_config(page_title="SmartBuild AI", layout="wide")
