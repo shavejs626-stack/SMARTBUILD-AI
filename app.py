@@ -24,9 +24,17 @@ with st.sidebar:
     far = st.slider("Max FAR", 0.5, 6.0, 3.0)
     count = int(st.number_input("Number of floors", 1, 6, 1))
 
-allowed = [t for t, v in ROOMS.items() if t != "staircase"
-           and not (building == "residential" and v[3] == "commercial")
-           and not (building == "commercial" and v[3] == "residential")]
+allowed = [
+    t for t, v in ROOMS.items()
+    if t != "staircase"
+    and (
+        (building == "residential" and v[3] in ["residential", "wet", "service", "open", "parking"])
+        or
+        (building == "commercial" and v[3] in ["commercial", "wet", "service", "open", "parking"])
+        or
+        (building == "mixed" and t != "staircase")
+    )
+]
 floors = []
 for i, tab in enumerate(st.tabs([f"Floor {i}" for i in range(count)])):
     with tab:
