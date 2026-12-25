@@ -33,8 +33,8 @@ def plot_floor(c, layout, n):
     fig.tight_layout()
     return fig
 
-def plot_3d(c, layout, height=10):
-    from .engine import ROOMS
+def plot_3d(c, layout):
+    from engine import ROOMS
     fig, k = go.Figure(), c["k"]
     for n, fl in enumerate(layout["floors"]):
         for r in fl["rooms"]:
