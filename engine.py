@@ -9,7 +9,7 @@ ROOMS = {
  "parking": (8, 160, 0, "parking"), "living": (9, 170, 0, "residential"),
  "drawing": (10, 150, 0, "residential"), "dining": (8, 100, 1, "residential"),
  "kitchen": (6, 80, 1, "residential"), "master_bedroom": (10, 160, 2, "residential"),
- "bedroom": (9, 120, 2, "residential"), "attached_bathroom": (5, 40, 2, "wet"),
+ "bedroom": (9, 120, 2, "residential"), "attached_bedroom": (5, 40, 2, "wet"),
  "bathroom": (5, 40, 1, "wet"), "toilet": (4, 24, 1, "wet"), "store": (5, 40, 2, "service"),
  "utility": (4, 35, 2, "service"), "balcony": (4, 50, 0, "open"), "open_space": (6, 80, 2, "open"),
  "shop": (9, 180, 0, "commercial"), "office": (9, 140, 1, "commercial"),
