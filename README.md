@@ -1,4 +1,3 @@
-# SmartBuild AI
 # 🏗️ SmartBuild AI
 ### AI-Powered Residential & Commercial Building Planning, Space Optimization and Floor Plan Generation System
 
