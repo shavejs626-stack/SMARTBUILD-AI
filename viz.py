@@ -8,8 +8,10 @@ COLORS = {"residential": "#cfe3f5", "wet": "#bfe8e0", "commercial": "#f7dcae",
           "service": "#e4dced", "open": "#d8edc4", "parking": "#d9d9d9", "stair": "#f3c4c0"}
 
 def plot_floor(c, layout, n):
-   from engine import ROOMS
+    from engine import ROOMS
     k, unit = c["k"], "m" if c["unit"] == "metres" else "ft"
+    fig, ax = plt.subplots(figsize=(8, 10))
+    ox, oy = c["left"], c["front"]
     fig, ax = plt.subplots(figsize=(8, 10))
     ox, oy = c["left"], c["front"]
     def rect(x, y, w, l, **kw): ax.add_patch(Rectangle((x / k, y / k), w / k, l / k, **kw))
